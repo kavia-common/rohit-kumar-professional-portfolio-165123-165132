@@ -1,0 +1,4 @@
+{
+    "command": "PORT=<port> HOST=<host> BROWSER=none npm start",
+    "working_directory": "/home/kavia/workspace/code-generation/rohit-kumar-professional-portfolio-165123-165132/portfolio_frontend"
+}
